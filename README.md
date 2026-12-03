@@ -29,3 +29,5 @@ be useless and deprecated.
 Homepage
 --------
 http://github.com/ezsystems/ezphttprequest
+
+**Official status:** Officially Approved for Exponential 6.
